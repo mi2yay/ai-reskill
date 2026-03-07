@@ -1,0 +1,220 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "curriculum": "カリキュラム",
+    "dashboard": "ダッシュボード",
+    "admin": "管理",
+    "login": "ログイン",
+    "register": "新規登録",
+    "logout": "ログアウト",
+    "switchLanguage": "English"
+  },
+  "landing": {
+    "hero": {
+      "badge": "AI時代のリスキリング",
+      "title": "AIスキルで",
+      "titleHighlight": "未来を切り拓く",
+      "subtitle": "Progate式のインタラクティブ学習で、AIの基礎から実践まで段階的に習得。クイズ・コードエディタ・AIプロンプト演習で手を動かしながら学べます。",
+      "startFree": "無料で始める",
+      "viewCurriculum": "カリキュラムを見る"
+    },
+    "stats": {
+      "modules": "学習モジュール",
+      "hours": "学習時間",
+      "badges": "獲得バッジ",
+      "free": "完全無料"
+    },
+    "features": {
+      "title": "なぜ このコースを選ぶのか",
+      "subtitle": "実際に手を動かす学習スタイルで、AI活用スキルを確実に身につけましょう",
+      "interactive": {
+        "title": "インタラクティブ学習",
+        "desc": "クイズ・コードエディタ・AIプロンプト演習で、手を動かしながら学習"
+      },
+      "curriculum": {
+        "title": "体系的カリキュラム",
+        "desc": "初心者から上級者まで、13モジュールで段階的にAIスキルを習得"
+      },
+      "badges": {
+        "title": "バッジ & 達成感",
+        "desc": "学習の進捗に応じてバッジを獲得。モチベーション維持をサポート"
+      },
+      "sources": {
+        "title": "信頼できるコンテンツ",
+        "desc": "Google・OpenAI・Anthropic・東京大学など公式情報源のみ参照"
+      }
+    },
+    "levels": {
+      "title": "3ステップで AIマスターへ",
+      "beginner": {
+        "label": "初級",
+        "title": "AI基礎",
+        "desc": "AIとは何か、どう使うか。基本概念から実際の活用法まで"
+      },
+      "intermediate": {
+        "label": "中級",
+        "title": "AI実践",
+        "desc": "API呼び出し・プロンプトエンジニアリング・AIエージェント構築"
+      },
+      "advanced": {
+        "label": "上級",
+        "title": "AIアーキテクト",
+        "desc": "RAG・倫理・セキュリティ・エンタープライズAI導入"
+      }
+    },
+    "cta": {
+      "title": "今すぐ学習を始めよう",
+      "subtitle": "無料アカウントを作成して、AI時代に必須のスキルを身につけましょう",
+      "register": "無料アカウントを作成",
+      "login": "ログインはこちら"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "ログイン",
+      "email": "メールアドレス",
+      "password": "パスワード",
+      "submit": "ログイン",
+      "googleLogin": "Googleでログイン",
+      "noAccount": "アカウントをお持ちでない方は",
+      "register": "新規登録",
+      "loggingIn": "ログイン中..."
+    },
+    "register": {
+      "title": "新規登録",
+      "name": "お名前",
+      "email": "メールアドレス",
+      "password": "パスワード（8文字以上）",
+      "submit": "登録する",
+      "googleRegister": "Googleで登録",
+      "hasAccount": "すでにアカウントをお持ちの方は",
+      "login": "ログイン",
+      "registering": "登録中..."
+    }
+  },
+  "dashboard": {
+    "title": "ダッシュボード",
+    "welcome": "おかえりなさい",
+    "stats": {
+      "modulesCompleted": "完了モジュール",
+      "lessonsCompleted": "完了レッスン",
+      "badges": "獲得バッジ"
+    },
+    "progress": {
+      "title": "学習進捗",
+      "notStarted": "未開始",
+      "inProgress": "進行中",
+      "completed": "完了",
+      "startLearning": "学習を始める",
+      "continue": "続きから学ぶ",
+      "review": "復習する"
+    },
+    "badges": {
+      "title": "獲得バッジ",
+      "noBadges": "まだバッジがありません。学習を進めてバッジを獲得しよう！",
+      "earned": "獲得済み"
+    },
+    "recentActivity": "最近の活動",
+    "lastActivity": "最終活動"
+  },
+  "curriculum": {
+    "title": "カリキュラム",
+    "subtitle": "13モジュール・3レベルで段階的にAIスキルを習得",
+    "levels": {
+      "beginner": "初級",
+      "intermediate": "中級",
+      "advanced": "上級"
+    },
+    "module": {
+      "hours": "時間",
+      "lessons": "レッスン",
+      "start": "学習を始める",
+      "continue": "続きから",
+      "completed": "完了済み",
+      "locked": "前のモジュールを完了してください"
+    },
+    "backToList": "一覧に戻る",
+    "tableOfContents": "目次",
+    "sources": "参考文献"
+  },
+  "quiz": {
+    "title": "理解度チェック",
+    "question": "問題",
+    "of": "／",
+    "submit": "回答を提出",
+    "retry": "もう一度挑戦",
+    "next": "次へ進む",
+    "passed": "合格！ よくできました",
+    "failed": "もう少し！ もう一度挑戦しよう",
+    "score": "スコア",
+    "loading": "問題を読み込み中...",
+    "unavailable": "クイズは現在利用できません",
+    "submitting": "採点中..."
+  },
+  "code": {
+    "title": "コードエディタ",
+    "run": "実行",
+    "running": "実行中...",
+    "output": "出力",
+    "reset": "リセット",
+    "hint": "ヒント",
+    "success": "正解！ よくできました",
+    "incomplete": "ブランクを埋めて実行してください",
+    "apiKeyPlaceholder": "YOUR_API_KEY を実際のキーに置き換えてください"
+  },
+  "prompt": {
+    "title": "AIプロンプトサンドボックス",
+    "placeholder": "Claudeへのメッセージを入力...",
+    "send": "送信",
+    "sending": "送信中...",
+    "clear": "クリア",
+    "rateLimitError": "レート制限に達しました。しばらく待ってから再試行してください。",
+    "errorPrefix": "エラー"
+  },
+  "flashcard": {
+    "title": "フラッシュカード",
+    "flip": "タップして裏返す",
+    "prev": "前へ",
+    "next": "次へ",
+    "progress": "枚目"
+  },
+  "admin": {
+    "title": "カリキュラム管理",
+    "upload": {
+      "title": "新しいカリキュラムをアップロード",
+      "desc": "Markdownファイル (.md) をアップロードしてカリキュラムを更新します。アップロード後すぐに反映されます。",
+      "select": "ファイルを選択",
+      "submit": "アップロード",
+      "uploading": "アップロード中...",
+      "success": "カリキュラムが正常に更新されました",
+      "error": "アップロードに失敗しました"
+    },
+    "currentVersion": "現在のバージョン",
+    "noAccess": "管理者権限が必要です"
+  },
+  "footer": {
+    "tagline": "AI時代のリスキリングプラットフォーム",
+    "curriculum": "カリキュラム",
+    "overview": "概要",
+    "beginner": "初級コース",
+    "intermediate": "中級コース",
+    "advanced": "上級コース",
+    "account": "アカウント",
+    "login": "ログイン",
+    "register": "新規登録",
+    "dashboard": "ダッシュボード",
+    "sources": "参考文献",
+    "copyright": "All rights reserved.",
+    "madeWith": "で作成"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "retry": "再試行",
+    "back": "戻る",
+    "next": "次へ",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "close": "閉じる"
+  }
+}

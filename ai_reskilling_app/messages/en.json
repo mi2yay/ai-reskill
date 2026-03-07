@@ -1,0 +1,220 @@
+{
+  "nav": {
+    "home": "Home",
+    "curriculum": "Curriculum",
+    "dashboard": "Dashboard",
+    "admin": "Admin",
+    "login": "Log In",
+    "register": "Sign Up",
+    "logout": "Log Out",
+    "switchLanguage": "日本語"
+  },
+  "landing": {
+    "hero": {
+      "badge": "AI Reskilling for the Modern Era",
+      "title": "Master AI Skills",
+      "titleHighlight": "Shape Your Future",
+      "subtitle": "Learn AI step-by-step with Progate-style interactive lessons — quizzes, live code editors, and AI prompt sandboxes included.",
+      "startFree": "Start for Free",
+      "viewCurriculum": "View Curriculum"
+    },
+    "stats": {
+      "modules": "Modules",
+      "hours": "Hours of Content",
+      "badges": "Badges to Earn",
+      "free": "100% Free"
+    },
+    "features": {
+      "title": "Why Choose This Course?",
+      "subtitle": "Hands-on, interactive learning to build real-world AI skills you can apply immediately",
+      "interactive": {
+        "title": "Interactive Learning",
+        "desc": "Quizzes, code editors, and AI prompt exercises — learn by doing"
+      },
+      "curriculum": {
+        "title": "Structured Curriculum",
+        "desc": "13 modules across 3 levels — from AI basics to enterprise implementation"
+      },
+      "badges": {
+        "title": "Badges & Achievements",
+        "desc": "Earn badges as you progress and stay motivated throughout your learning journey"
+      },
+      "sources": {
+        "title": "Trusted Content",
+        "desc": "Content sourced exclusively from Google, OpenAI, Anthropic, University of Tokyo, and other authoritative sources"
+      }
+    },
+    "levels": {
+      "title": "3 Levels to AI Mastery",
+      "beginner": {
+        "label": "Beginner",
+        "title": "AI Foundations",
+        "desc": "What is AI? How to use it? From core concepts to practical applications"
+      },
+      "intermediate": {
+        "label": "Intermediate",
+        "title": "AI Builder",
+        "desc": "API calls, prompt engineering, and building your first AI agents"
+      },
+      "advanced": {
+        "label": "Advanced",
+        "title": "AI Architect",
+        "desc": "RAG, ethics, security, and enterprise AI deployment strategies"
+      }
+    },
+    "cta": {
+      "title": "Start Learning Today",
+      "subtitle": "Create a free account and build the AI skills essential for the modern workplace",
+      "register": "Create Free Account",
+      "login": "Already have an account?"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Log In",
+      "email": "Email Address",
+      "password": "Password",
+      "submit": "Log In",
+      "googleLogin": "Continue with Google",
+      "noAccount": "Don't have an account?",
+      "register": "Sign Up",
+      "loggingIn": "Logging in..."
+    },
+    "register": {
+      "title": "Create Account",
+      "name": "Full Name",
+      "email": "Email Address",
+      "password": "Password (min 8 characters)",
+      "submit": "Create Account",
+      "googleRegister": "Sign up with Google",
+      "hasAccount": "Already have an account?",
+      "login": "Log In",
+      "registering": "Creating account..."
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "stats": {
+      "modulesCompleted": "Modules Completed",
+      "lessonsCompleted": "Lessons Completed",
+      "badges": "Badges Earned"
+    },
+    "progress": {
+      "title": "Your Progress",
+      "notStarted": "Not Started",
+      "inProgress": "In Progress",
+      "completed": "Completed",
+      "startLearning": "Start Learning",
+      "continue": "Continue",
+      "review": "Review"
+    },
+    "badges": {
+      "title": "Your Badges",
+      "noBadges": "No badges yet. Keep learning to earn your first badge!",
+      "earned": "Earned"
+    },
+    "recentActivity": "Recent Activity",
+    "lastActivity": "Last Activity"
+  },
+  "curriculum": {
+    "title": "Curriculum",
+    "subtitle": "Master AI skills across 13 modules and 3 levels",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "module": {
+      "hours": "hours",
+      "lessons": "lessons",
+      "start": "Start Module",
+      "continue": "Continue",
+      "completed": "Completed",
+      "locked": "Complete previous modules to unlock"
+    },
+    "backToList": "Back to Curriculum",
+    "tableOfContents": "Table of Contents",
+    "sources": "Sources"
+  },
+  "quiz": {
+    "title": "Knowledge Check",
+    "question": "Question",
+    "of": "of",
+    "submit": "Submit Answers",
+    "retry": "Try Again",
+    "next": "Continue",
+    "passed": "Well done! You passed",
+    "failed": "Not quite — give it another try",
+    "score": "Score",
+    "loading": "Loading questions...",
+    "unavailable": "Quiz unavailable",
+    "submitting": "Grading..."
+  },
+  "code": {
+    "title": "Code Editor",
+    "run": "Run",
+    "running": "Running...",
+    "output": "Output",
+    "reset": "Reset",
+    "hint": "Hint",
+    "success": "Correct! Well done",
+    "incomplete": "Fill in the blanks and run the code",
+    "apiKeyPlaceholder": "Replace YOUR_API_KEY with your actual key"
+  },
+  "prompt": {
+    "title": "AI Prompt Sandbox",
+    "placeholder": "Message Claude...",
+    "send": "Send",
+    "sending": "Sending...",
+    "clear": "Clear",
+    "rateLimitError": "Rate limit reached. Please wait a moment before trying again.",
+    "errorPrefix": "Error"
+  },
+  "flashcard": {
+    "title": "Flashcards",
+    "flip": "Click to flip",
+    "prev": "Previous",
+    "next": "Next",
+    "progress": "of"
+  },
+  "admin": {
+    "title": "Curriculum Admin",
+    "upload": {
+      "title": "Upload New Curriculum",
+      "desc": "Upload a Markdown file (.md) to update the curriculum. Changes take effect immediately.",
+      "select": "Choose File",
+      "submit": "Upload",
+      "uploading": "Uploading...",
+      "success": "Curriculum updated successfully",
+      "error": "Upload failed"
+    },
+    "currentVersion": "Current Version",
+    "noAccess": "Admin access required"
+  },
+  "footer": {
+    "tagline": "AI Reskilling Platform",
+    "curriculum": "Curriculum",
+    "overview": "Overview",
+    "beginner": "Beginner Course",
+    "intermediate": "Intermediate Course",
+    "advanced": "Advanced Course",
+    "account": "Account",
+    "login": "Log In",
+    "register": "Sign Up",
+    "dashboard": "Dashboard",
+    "sources": "Sources",
+    "copyright": "All rights reserved.",
+    "madeWith": "Made with"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "back": "Back",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close"
+  }
+}
